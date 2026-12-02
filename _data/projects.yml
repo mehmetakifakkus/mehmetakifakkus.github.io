@@ -1,4 +1,14 @@
 # Projects shown on the homepage and /projects. Order = display order.
+- title: "Grafiks.art: Üretken Sanat"
+  image: /img/grafiks-art-thumbnail.png
+  description: >-
+    Tarayıcıda canlı çizilen üretken / hesaplamalı sanat galerisi: gürültü
+    dalgaları, İslami ve sekizgen döşemeler, spirograf, perspektif
+    apartmanlar ve lastik germe. Her eser tek bir matematiksel kuraldan
+    doğar; parametreleri kaydırıcılarla değiştirilebilir.
+  demo: https://grafiks.art
+  tags: [üretken sanat, hesaplamalı geometri, javascript]
+
 - title: PTE Çalışma Masası
   image: /img/pte-calisma-masasi-thumbnail.png
   description: >-
