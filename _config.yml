@@ -26,3 +26,10 @@ plugins:
 
 exclude:
   - README.md
+
+# Keep the Google Search Console verification file out of sitemap.xml.
+defaults:
+  - scope:
+      path: google38bcc64bd3f617df.html
+    values:
+      sitemap: false
