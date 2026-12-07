@@ -9,6 +9,17 @@
   demo: https://grafiksart.netlify.app
   tags: [üretken sanat, hesaplamalı geometri, javascript]
 
+- title: "Grafiks.art: Spiral ve Bölme Serileri"
+  image: /img/grafiks-spiral-bolme-thumbnail.png
+  description: >-
+    Bir resmi tek bir kuralla çizgiye çeviren beş eser: merkezden dışa
+    dönen tek bir çizgi resmin koyu yerlerinde kalınlaşır, kesilir ya da
+    titrer; bir kâğıt ise ayrıntının olduğu yerde bölünerek küçülür.
+    Portre, yazı ya da kendi resminizle denenebilir; etkileşimli kipte
+    resim fare gezdikçe ortaya çıkar.
+  demo: https://grafiksart.netlify.app/spiral/thickness
+  tags: [üretken sanat, görüntü işleme, javascript]
+
 - title: PTE Çalışma Masası
   image: /img/pte-calisma-masasi-thumbnail.png
   description: >-
