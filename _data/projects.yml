@@ -10,6 +10,23 @@
   demo: https://pergel.art/
   tags: [üretken sanat, hesaplamalı geometri, javascript]
 
+- title: "Geometrik Sanat (Kitap)"
+  image: /img/geometrik-sanat-thumbnail.png
+  description: >-
+    "Bir kural, bir eser": pergel.art'taki eserlerin kâğıda dizilmiş hâli.
+    26 bölümün her biri tek bir kuralı tek cümleyle söyler, adım adım kurar,
+    bütün seçeneklerini yan yana gösterir, kimden geldiğini anlatır ve
+    çalışan koduyla "kendin dene" der. Türkçe ve İngilizce. Örnek PDF'te
+    kapak ile Dalgalar ve Yıldız Döşemeleri bölümleri var.
+  links:
+    - label: Örnek PDF (TR)
+      url: /books/geometrik-sanat-ornek.pdf
+    - label: Sample PDF (EN)
+      url: /books/geometric-art-sample.pdf
+    - label: Kodları dene
+      url: https://pergel.art/play/waves
+  tags: [kitap, üretken sanat, hesaplamalı geometri]
+
 - title: PTE Çalışma Masası
   image: /img/pte-calisma-masasi-thumbnail.png
   description: >-
