@@ -1,10 +1,11 @@
 <article class="card">
-  <a class="card-img" href="{{ include.project.demo | default: include.project.github }}"><img src="{{ include.project.image | relative_url }}" alt="{{ include.project.title }} ekran görüntüsü" loading="lazy"></a>
+  <a class="card-img" href="{{ include.project.demo | default: include.project.github | default: include.project.links[0].url }}"><img src="{{ include.project.image | relative_url }}" alt="{{ include.project.title }} ekran görüntüsü" loading="lazy"></a>
   <div class="card-body">
     <h3>{{ include.project.title }}</h3>
     <p>{{ include.project.description }}</p>
     <div class="card-links">
       {% if include.project.demo %}<a href="{{ include.project.demo }}">Canlı demo</a>{% endif %}
+      {% for link in include.project.links %}<a href="{{ link.url }}">{{ link.label }}</a>{% endfor %}
       {% if include.project.github %}<a href="{{ include.project.github }}">GitHub</a>{% endif %}
     </div>
   </div>
