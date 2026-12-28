@@ -1,16 +1,16 @@
 ---
 layout: post
-title: "Grafiks.art Yayında: Çizgiler, Kurallar ve Arkasındaki Algoritmalar"
+title: "Pergel.art Yayında: Çizgiler, Kurallar ve Arkasındaki Algoritmalar"
 date: 2026-12-07
 
 tags: [üretken sanat, hesaplamalı geometri, algoritmalar]
 ---
 
-Uzun zamandır üzerinde çalıştığım üretken / hesaplamalı sanat galerisi artık yayında: **[grafiks-art.vercel.app](https://grafiks-art.vercel.app/)**
+Uzun zamandır üzerinde çalıştığım üretken / hesaplamalı sanat galerisi artık yayında: **[pergel.art](https://pergel.art/)**
 
 Galeride şu an 46 eser var. Hiçbiri hazır bir resim ya da video değil; hepsi sayfayı açtığınız anda tarayıcıda, birkaç satır matematikle yeniden çiziliyor.
 
-<img src="/img/grafiks/galeri.png" alt="Grafiks.art galerisinin ana sayfası" width="720">
+<img src="/img/grafiks/galeri.png" alt="Pergel.art galerisinin ana sayfası" width="720">
 
 ## Neyi amaçlıyorum?
 
@@ -59,9 +59,9 @@ Aynı spiralin koyu yerlerde kesildiği ve titrediği iki kardeşi daha var. Haz
 
 ## Bakmak isterseniz
 
-* Galeri: [grafiks-art.vercel.app](https://grafiks-art.vercel.app/)
-* Gerilen Lastik: [eser](https://grafiks-art.vercel.app/stretched-tire/basic) ve [yazısı](https://grafiks-art.vercel.app/blog/stretching-rubber)
-* İslami Döşeme: [eser](https://grafiks-art.vercel.app/tiling/islamic-tiling) ve [yazısı](https://grafiks-art.vercel.app/blog/islamic-tiling)
-* Kalınlaşan Spiral: [eser](https://grafiks-art.vercel.app/spiral/thickness) ve [yazısı](https://grafiks-art.vercel.app/blog/spiral-thickness)
+* Galeri: [pergel.art](https://pergel.art/)
+* Gerilen Lastik: [eser](https://pergel.art/stretched-tire/basic) ve [yazısı](https://pergel.art/blog/stretching-rubber)
+* İslami Döşeme: [eser](https://pergel.art/tiling/islamic-tiling) ve [yazısı](https://pergel.art/blog/islamic-tiling)
+* Kalınlaşan Spiral: [eser](https://pergel.art/spiral/thickness) ve [yazısı](https://pergel.art/blog/spiral-thickness)
 
 Bir eseri açın, panelden bir kaydırıcıyı oynatın, sonra da köşedeki düğmeden nasıl yapıldığına bakın. Fikir ve eleştirilerinizi duymak isterim.

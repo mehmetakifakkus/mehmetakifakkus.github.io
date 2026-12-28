@@ -1,12 +1,13 @@
 # Projects shown on the homepage and /projects. Order = display order.
-- title: "Grafiks.art: Üretken Sanat"
+- title: "Pergel.art: Üretken Sanat"
   image: /img/grafiks-art-thumbnail.png
   description: >-
-    Tarayıcıda canlı çizilen üretken / hesaplamalı sanat galerisi: gürültü
-    dalgaları, İslami ve sekizgen döşemeler, spirograf, perspektif
-    apartmanlar ve lastik germe. Her eser tek bir matematiksel kuraldan
-    doğar; parametreleri kaydırıcılarla değiştirilebilir.
-  demo: https://grafiks-art.vercel.app/
+    Tarayıcıda canlı çizilen üretken / hesaplamalı sanat galerisi: siyah
+    beyaz çizgilerle gürültü dalgaları, İslami ve sekizgen döşemeler,
+    spirograf, gerilen lastik ve resmi çizgiye çeviren spiraller. Her eser
+    tek bir basit kuraldan doğar; parametreleri kaydırıcılarla
+    değiştirilebilir, nasıl yapıldığı adım adım yazılarla anlatılır.
+  demo: https://pergel.art/
   tags: [üretken sanat, hesaplamalı geometri, javascript]
 
 - title: PTE Çalışma Masası
